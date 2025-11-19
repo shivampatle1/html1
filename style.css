@@ -1,0 +1,14 @@
+h3{
+  
+    font-weight: bold;
+  color: blueviolet;
+  text-align: center;
+}
+
+footer{
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #f1f1f1;
+    color: #555;
+}
